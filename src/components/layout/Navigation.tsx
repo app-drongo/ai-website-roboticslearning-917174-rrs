@@ -2,7 +2,7 @@
 
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, X, Mail, Code, Zap , Clock, Moon, Mail} from 'lucide-react';
+import { Menu, X, Mail, Code, Zap , Clock, Moon, Mail, Heart} from 'lucide-react';
 import { useState } from 'react';
 import { useSmartNavigation } from '@/hooks/useSmartNavigation';
 
