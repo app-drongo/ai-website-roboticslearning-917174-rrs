@@ -9,7 +9,7 @@ import { useState, useEffect } from 'react';
 import { useSmartNavigation } from '@/hooks/useSmartNavigation';
 
 const DEFAULT_HERO = {
-  headline: 'Build the Future with Robotics',
+  headline: 'Test the Future with Robotics',
   subheadline:
     'Transform your understanding of robotics through comprehensive courses, hands-on projects, and cutting-edge simulation tools designed for learners at every level.',
   ctaText: 'Start Learning Today',
